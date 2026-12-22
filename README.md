@@ -79,7 +79,6 @@ Meu estúdio indie de jogos de navegador. O site é uma locadora 3D navegável e
 | **Plantão das 3h** | Jogo de anomalias numa locadora que se repete |
 | **Digite ou Morra** | Jogo de digitação |
 | **Sinal Fraco** | Shooter de ondas com ricochete, upgrades e chefes |
-| **Estouro** | Ação com bombas e reações em cadeia, estilo arcade, num arraial de São João |
 
  **[Entrar na locadora →](https://osinstudio.vercel.app)**
 
