@@ -61,7 +61,7 @@ def header():
 <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1.1s" repeatCount="indefinite"/>
 </rect>
 <text x="48" y="172" font-family="{SANS}" font-size="26" font-weight="600" fill="#F2F4F7">Desenvolvedor back-end júnior</text>
-<text x="48" y="202" font-family="{SANS}" font-size="17" fill="#9AA4B2">APIs REST em C#/.NET e Java/Spring &#183; jogos de terror retrô no Osin Studio</text>
+<text x="48" y="202" font-family="{SANS}" font-size="17" fill="#9AA4B2">APIs REST em C#/.NET e Java/Spring &#183; jogos de navegador no Osin Studio</text>
 {cassette(W - 48 - 184, 62)}
 <g fill="#FFFFFF" opacity="0.035">{scan}</g>
 </svg>
