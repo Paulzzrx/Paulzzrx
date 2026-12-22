@@ -15,7 +15,7 @@
 
 Sou o **Paulo Victor Sousa Santos**, desenvolvedor back-end júnior de São Paulo e técnico em Desenvolvimento de Sistemas pela **Etec de Embu**. Gosto de construir APIs REST com regra de negócio de verdade, banco relacional e testes automatizados, principalmente em **C#/.NET** e **Java/Spring Boot**. Estou procurando vaga como dev back-end.
 
-Também tenho o **[Osin Studio](https://osinstudio.vercel.app)**, meu estúdio indie de jogos de navegador feitos do zero em JavaScript e Three.js, com gêneros bem diferentes: roguelite de ação, roguelike de cartas, terror, sobrevivência e digitação.
+Também tenho o **[Osin Studio](https://osinstudio.vercel.app)**, meu estúdio indie de jogos de navegador feitos do zero em JavaScript e Three.js, com gêneros bem diferentes: roguelite de ação, roguelike de cartas, anomalias, digitação e shooter de ondas.
 
 *Junior back-end developer from São Paulo, Brazil (C#/.NET, Java/Spring Boot), open to work.*
 
@@ -73,9 +73,6 @@ Meu estúdio indie de jogos de navegador. O site é uma locadora 3D navegável e
 |---|---|
 | **Colossus** | Roguelite de ação, com salas, chefes, lojas e melhorias permanentes |
 | **A Velha** | Roguelike de cartas sobre um jogo da velha amaldiçoado, com bolsas e chefes |
-| **O Porão** | Aventura de terror com enigmas e 3 finais |
-| **Não Olhe Para Trás** | Sobrevivência com uma criatura que só se mexe quando você não olha |
-| **O Último Turno** | Gerenciamento de câmeras e energia, com três noites e três finais |
 | **Plantão das 3h** | Jogo de anomalias numa locadora que se repete |
 | **Digite ou Morra** | Jogo de digitação |
 | **Sinal Fraco** | Shooter de ondas com ricochete, upgrades e chefes |
