@@ -1,46 +1,64 @@
-<h1>Olá! Eu sou o Paulo Victor 👋</h1>
+<a href="https://paulosantos-dev.vercel.app"><img src="./assets/header.svg" width="100%" alt="Paulo Victor: desenvolvedor back-end júnior em São Paulo"></a>
 
-**Desenvolvedor júnior** de São Paulo, técnico em Desenvolvimento de Sistemas pela Etec de Embu. Gosto de construir APIs REST bem testadas, aplicações full stack e jogos.
-*Junior software developer from São Paulo, Brazil — REST APIs, full stack apps and games.*
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com/?font=JetBrains%20Mono&weight=500&size=20&duration=2800&pause=1400&color=FF3D6E&center=true&vCenter=true&width=640&height=44&lines=Procurando%20vaga%20como%20dev%20back-end;APIs%20REST%20com%20C%23%2F.NET%20e%20Java%2FSpring%20Boot;Testes%20automatizados%20e%20bancos%20relacionais;Nas%20horas%20vagas%3A%20jogos%20de%20terror%20retr%C3%B4"><img src="https://readme-typing-svg.demolab.com/?font=JetBrains%20Mono&weight=500&size=20&duration=2800&pause=1400&color=D21F4E&center=true&vCenter=true&width=640&height=44&lines=Procurando%20vaga%20como%20dev%20back-end;APIs%20REST%20com%20C%23%2F.NET%20e%20Java%2FSpring%20Boot;Testes%20automatizados%20e%20bancos%20relacionais;Nas%20horas%20vagas%3A%20jogos%20de%20terror%20retr%C3%B4" alt="Procurando vaga como dev back-end"></picture>
+</p>
 
-- 🔭 Tenho projetos com **C# + .NET**, **Node.js + TypeScript**, **React**, **Java + Spring Boot** e **Python**
-- 🧪 Todo projeto aqui tem testes automatizados e CI no GitHub Actions
-- 🌐 Portfólio: **[paulosantos-dev.vercel.app](https://paulosantos-dev.vercel.app)**
-- 📫 Contato: **paulov.ssantos012@gmail.com**
+<p align="center">
+  <a href="https://paulosantos-dev.vercel.app"><img src="https://img.shields.io/badge/Portf%C3%B3lio-161B22?style=for-the-badge&logo=vercel&logoColor=FF3D6E" alt="Portfólio"></a>
+  <a href="https://www.linkedin.com/in/paulo-victor-santos-dev/"><img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI0ZGM0Q2RSIgZD0iTTMgOWg0djEySDN6TTUgM2EyIDIgMCAxIDEgMCA0IDIgMiAwIDAgMSAwLTR6TTkgOWgzLjh2MS43aC4xYy41LTEgMS44LTIgMy43LTIgNCAwIDQuNCAyLjYgNC40IDZWMjFoLTR2LTUuNmMwLTEuMyAwLTMtMS45LTNzLTIuMSAxLjQtMi4xIDIuOVYyMUg5eiIvPjwvc3ZnPg%3D%3D" alt="LinkedIn"></a>
+  <a href="mailto:paulov.ssantos012@gmail.com"><img src="https://img.shields.io/badge/E--mail-161B22?style=for-the-badge&logo=gmail&logoColor=FF3D6E" alt="E-mail"></a>
+  <a href="https://wa.me/5511910484596"><img src="https://img.shields.io/badge/WhatsApp-161B22?style=for-the-badge&logo=whatsapp&logoColor=FF3D6E" alt="WhatsApp"></a>
+</p>
 
-<h2>Projetos em destaque</h2>
+## Sobre mim
 
-| Projeto | O que é | Tecnologias |
-|---|---|---|
-| [library-api](https://github.com/Paulzzrx/library-api) | API de biblioteca: livros, membros, empréstimos, atrasos e multa | Java 21 · Spring Boot 3 · JPA · JUnit 5 · Mockito |
-| [billing-events](https://github.com/Paulzzrx/billing-events) | Cobranças com microsserviços orientados a eventos | Kotlin · Java · Spring Boot · AWS SQS · LocalStack · Terraform |
-| [stockflow-api](https://github.com/Paulzzrx/stockflow-api) | API de estoque e pedidos com Clean Architecture | C# · .NET 10 · EF Core · xUnit |
-| [appointment-scheduler-api](https://github.com/Paulzzrx/appointment-scheduler-api) | Agendamento de serviços para pequenos negócios | C# · ASP.NET Core · EF Core · SQLite |
-| [expense-tracker](https://github.com/Paulzzrx/expense-tracker) | Controle de gastos full stack com login e gráficos | React · Node.js · Express · TypeScript · SQLite |
-| [csv-cleaner](https://github.com/Paulzzrx/csv-cleaner) | Limpeza e validação de planilhas CSV | Python · pandas · pytest |
+Sou o **Paulo Victor Sousa Santos**, desenvolvedor back-end júnior de São Paulo e técnico em Desenvolvimento de Sistemas pela **Etec de Embu**. Gosto de construir APIs REST com regra de negócio de verdade, banco relacional e testes automatizados, principalmente em **C#/.NET** e **Java/Spring Boot**. Estou procurando vaga como dev back-end.
 
-<h2>Linguagens e ferramentas</h2>
-<div align="center">
-  <img height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" title="Java" />
-  <img height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" title="Spring" />
-  <img height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" title="C#" />
-  <img height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" title=".NET" />
-  <img height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" title="TypeScript" />
-  <img height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" title="JavaScript" />
-  <img height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" title="Node.js" />
-  <img height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" title="React" />
-  <img height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" title="Python" />
-  <img height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" title="MySQL" />
-  <img height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-original.svg" title="SQL Server" />
-  <img height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" title="Git" />
-  <img height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" title="HTML5" />
-  <img height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" title="CSS3" />
-</div>
+Nas horas vagas, faço jogos de terror retrô para o navegador no **[Osin Studio](https://osinstudio.vercel.app)**.
 
-<h2>Contato</h2>
-<div align="center">
-  <a href="https://www.linkedin.com/in/paulo-victor-santos-dev/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:paulov.ssantos012@gmail.com"><img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
-  <a href="https://wa.me/5511910484596"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
-  <a href="https://paulosantos-dev.vercel.app"><img src="https://img.shields.io/badge/Portf%C3%B3lio-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio"></a>
-</div>
+*Junior back-end developer from São Paulo, Brazil (C#/.NET, Java/Spring Boot), open to work.*
+
+## Projetos em destaque
+
+<p align="center">
+<a href="https://github.com/Paulzzrx/library-api"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-library-api-dark.svg"><img src="./assets/card-library-api-light.svg" alt="library-api: API de biblioteca em Java/Spring Boot" width="49%"></picture></a>
+<a href="https://github.com/Paulzzrx/billing-events"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-billing-events-dark.svg"><img src="./assets/card-billing-events-light.svg" alt="billing-events: Cobranças orientadas a eventos em Kotlin/Spring" width="49%"></picture></a>
+<a href="https://github.com/Paulzzrx/stockflow-api"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-stockflow-api-dark.svg"><img src="./assets/card-stockflow-api-light.svg" alt="stockflow-api: API de estoque em C#/.NET" width="49%"></picture></a>
+<a href="https://github.com/Paulzzrx/appointment-scheduler-api"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-appointment-scheduler-api-dark.svg"><img src="./assets/card-appointment-scheduler-api-light.svg" alt="appointment-scheduler-api: API de agendamento em ASP.NET Core" width="49%"></picture></a>
+<a href="https://github.com/Paulzzrx/expense-tracker"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-expense-tracker-dark.svg"><img src="./assets/card-expense-tracker-light.svg" alt="expense-tracker: Controle de gastos em React/Node" width="49%"></picture></a>
+<a href="https://github.com/Paulzzrx/csv-cleaner"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-csv-cleaner-dark.svg"><img src="./assets/card-csv-cleaner-light.svg" alt="csv-cleaner: Limpeza de planilhas em Python" width="49%"></picture></a>
+</p>
+
+## Stack
+
+<table>
+  <tr>
+    <td><b>Linguagens</b></td>
+    <td><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cs%2Cjava%2Cts%2Cjs%2Cpy&theme=dark"><img src="https://skillicons.dev/icons?i=cs%2Cjava%2Cts%2Cjs%2Cpy&theme=light" alt="cs, java, ts, js, py" height="40"></picture></td>
+  </tr>
+  <tr>
+    <td><b>Back-end</b></td>
+    <td><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=dotnet%2Cspring%2Cnodejs&theme=dark"><img src="https://skillicons.dev/icons?i=dotnet%2Cspring%2Cnodejs&theme=light" alt="dotnet, spring, nodejs" height="40"></picture></td>
+  </tr>
+  <tr>
+    <td><b>Front-end</b></td>
+    <td><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react%2Chtml%2Ccss&theme=dark"><img src="https://skillicons.dev/icons?i=react%2Chtml%2Ccss&theme=light" alt="react, html, css" height="40"></picture></td>
+  </tr>
+  <tr>
+    <td><b>Dados e ferramentas</b></td>
+    <td><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres%2Cmysql&theme=dark"><img src="https://skillicons.dev/icons?i=postgres%2Cmysql&theme=light" alt="postgres, mysql" height="40"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sqlserver-dark.svg"><img src="./assets/sqlserver-light.svg" alt="SQL Server" height="40"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git&theme=dark"><img src="https://skillicons.dev/icons?i=git&theme=light" alt="git" height="40"></picture></td>
+  </tr>
+</table>
+
+## Osin Studio
+
+<a href="https://osinstudio.vercel.app"><img src="./assets/osin-studio.png" width="100%" alt="Tela inicial do Osin Studio: uma locadora 3D em pixel art, aberta 24 horas"></a>
+
+Meu estúdio de jogos de navegador: uma locadora 3D em estilo 32-bit, aberta 24 horas, que leva aos jogos que eu desenvolvo, como **Colossus**, **A Velha**, **Plantão das 3h** e **Digite ou Morra**. **[Entrar na locadora →](https://osinstudio.vercel.app)**
+
+## Atividade
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Paulzzrx/Paulzzrx/output/stats-dark.svg"><img src="https://raw.githubusercontent.com/Paulzzrx/Paulzzrx/output/stats-light.svg" alt="Atividade no GitHub nos últimos 12 meses, incluindo contribuições privadas" width="100%"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Paulzzrx/Paulzzrx/output/snake-dark.svg"><img src="https://raw.githubusercontent.com/Paulzzrx/Paulzzrx/output/snake-light.svg" alt="Cobrinha comendo o gráfico de contribuições" width="100%"></picture>

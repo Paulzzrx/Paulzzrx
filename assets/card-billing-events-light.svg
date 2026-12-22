@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="168" viewBox="0 0 480 168" role="img" aria-label="billing-events: Cobranças orientadas a eventos: API em Kotlin e worker Java lendo filas SQS.">
+<rect width="480" height="168" rx="12" fill="#F6F8FA"/>
+<rect x="0" y="22" width="4" height="34" fill="#D21F4E"/>
+<text x="28" y="47" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="20" font-weight="700" fill="#1F2328">billing-events</text>
+<circle cx="393.0" cy="41" r="6" fill="#A97BFF"/>
+<text x="452" y="46" text-anchor="end" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="14" fill="#59636E">Kotlin</text>
+<text x="28" y="84" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="16" fill="#1F2328"><tspan x="28" dy="0">Cobranças orientadas a eventos: API em Kotlin e</tspan><tspan x="28" dy="22">worker Java lendo filas SQS.</tspan></text>
+<text x="28" y="146" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13.5" fill="#59636E">Kotlin · Spring Boot · AWS SQS (LocalStack) · Terraform</text>
+</svg>

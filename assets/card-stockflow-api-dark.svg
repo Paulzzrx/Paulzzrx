@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="168" viewBox="0 0 480 168" role="img" aria-label="stockflow-api: API de estoque e pedidos com Clean Architecture e autenticação JWT.">
+<rect width="480" height="168" rx="12" fill="#161B22"/>
+<rect x="0" y="22" width="4" height="34" fill="#FF3D6E"/>
+<text x="28" y="47" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="20" font-weight="700" fill="#E6EDF3">stockflow-api</text>
+<circle cx="423.0" cy="41" r="6" fill="#178600"/>
+<text x="452" y="46" text-anchor="end" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="14" fill="#8B949E">C#</text>
+<text x="28" y="84" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="16" fill="#E6EDF3"><tspan x="28" dy="0">API de estoque e pedidos com Clean Architecture e</tspan><tspan x="28" dy="22">autenticação JWT.</tspan></text>
+<text x="28" y="146" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13.5" fill="#8B949E">C# · .NET 10 · EF Core · xUnit · Docker</text>
+</svg>
